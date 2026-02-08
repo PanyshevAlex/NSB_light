@@ -1,0 +1,7 @@
+python train_tgn2.py --gpu_n=0 --dataset_name='tgbn-trade' --dataset_size=1.0 --emb_dim=784 --n_neighbours=25 --lr=1e-3 --experiment_name="trade" --run_name='moving_average' --max_epochs=5 --patience=20 --semi_loss_weight=1. --noise_factor=0.01 --window=3 --seed=2
+
+python train_tgn2.py --accumulate_grad_batches=50 --gpu_n=-1 --dataset_name='tgbn-genre' --dropout=0.1 --dataset_size=1. --emb_dim=784 --n_neighbours=30 --lr=1e-4 --experiment_name="genre" --run_name='moving_average' --max_epochs=1 --patience=3 --semi_loss_weight=1. --noise_factor=0.01 --window=1 --weight_decay=0.1 --use_gradient_clip=false --seed=1
+
+python train_tgn2.py --gpu_n=-1 --dataset_name='tgbn-reddit' --dataset_size=1.0 --emb_dim=784 --n_neighbours=30 --lr=1e-4 --experiment_name="reddit" --run_name='moving_average' --max_epochs=1 --patience=5 --semi_loss_weight=1. --noise_factor=0.01 --window=9 --weight_decay=0. --use_gradient_clip=false --accumulate_grad_batches=25 --seed=1
+
+python train_tgn2.py --gpu_n=-1 --accumulate_grad_batches=1 --dataset_name='tgbn-token' --dataset_size=1.0 --emb_dim=1024 --n_neighbours=10 --lr=1e-4 --experiment_name="token" --run_name='moving_average' --max_epochs=1 --patience=3 --semi_loss_weight=1. --noise_factor=0.01 --window=7 --weight_decay=0. --use_gradient_clip=false --seed=1
